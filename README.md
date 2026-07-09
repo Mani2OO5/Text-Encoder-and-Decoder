@@ -100,3 +100,16 @@ The place method encodes the message "Hello World!" by modifying the alpha chann
 
 - Python 3.x
 - Pillow 12.0.0 (for image processing)
+
+## 👨🏻‍💻 Author
+
+Created by Mani Arab
+
+If you find this project useful, feel free to ⭐ the repo or fork it!
+---
+
+## ⚖️ License
+
+This project is released under the MIT License, so you can freely use, modify, and share it.
+
+
